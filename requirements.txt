@@ -1,0 +1,12 @@
+anthropic
+langgraph
+langchain-core
+langchain-anthropic
+fastapi
+uvicorn[standard]
+yfinance
+langfuse
+python-dotenv
+sse-starlette
+httpx
+finnhub-python
